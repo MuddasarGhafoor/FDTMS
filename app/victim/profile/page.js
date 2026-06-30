@@ -1,0 +1,39 @@
+// app/victim/profile/page.js
+import PortalLayout from '@/components/PortalLayout';
+import UserProfile from '@/components/common/UserProfile';
+import { getCurrentUser } from '@/lib/auth';
+import { redirect } from 'next/navigation';
+import { cookies } from 'next/headers';
+
+export default async function VictimProfilePage() {
+  const user = await getCurrentUser();
+
+  if (!user || user.role?.toLowerCase() !== 'victim') {
+    redirect('/login');
+  }
+
+  const sessionCookie = cookies().get('session')?.value || '';
+
+  const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'}/api/profile`, {
+    cache: 'no-store',
+    headers: {
+      Cookie: `session=${sessionCookie}`,
+    },
+  });
+
+  if (!res.ok) {
+    redirect('/login');
+  }
+
+  const profile = await res.json();
+
+  if (!profile?.person) {
+    redirect('/login');
+  }
+
+  return (
+    <PortalLayout>
+      <UserProfile profile={profile} />
+    </PortalLayout>
+  );
+}

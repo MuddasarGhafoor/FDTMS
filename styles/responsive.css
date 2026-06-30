@@ -1,0 +1,2203 @@
+/* ============================================================
+   responsive.css
+   Flood Donation Tracking Management System
+   Responsive styles for screens below 1024px
+   ============================================================ */
+
+/* ---------- TABLET & BELOW (max-width: 1280px) ---------- */
+@media screen and (max-width: 1280px) {
+  
+  /* ----- Containers ----- */
+  .container,
+  .portal-container {
+    max-width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  /* ----- Navbar ----- */
+  .navbar .container {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  /* ----- Hero ----- */
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .hero-text p {
+    font-size: 20px;
+  }
+
+  /* ----- Overview ----- */
+  .overview-grid {
+    gap: 30px;
+  }
+
+  /* ----- Stats ----- */
+  .stats-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .stat-card {
+    flex: 1 1 200px;
+    min-width: 160px;
+  }
+
+  /* ----- Footer ----- */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  /* ----- Portal Sidebar ----- */
+  .portal-sidebar {
+    width: 220px;
+    flex-shrink: 0;
+  }
+
+  /* ----- Dashboard Stats ----- */
+  .dashboard-stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+
+  /* ----- Reports Grid ----- */
+  .reports-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* ----- Profile Cards ----- */
+  .cards-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .profile-card {
+    height: auto;
+    min-height: 350px;
+  }
+
+  /* ----- Register Form ----- */
+  .register-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* ----- Map Legend ----- */
+  .map-legend {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* ----- Contact Grid ----- */
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================================
+   TABLET (max-width: 992px)
+   ============================================================ */
+@media screen and (max-width: 992px) {
+  
+  /* ----- Portal Layout ----- */
+  .portal-layout {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .portal-sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .sidebar-header {
+    min-height: auto;
+    padding: 12px 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .header-main {
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .logo-section {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .logo-text h2 {
+    font-size: 18px;
+  }
+
+  .portal-subtitle {
+    font-size: 11px;
+  }
+
+  .user-info {
+    font-size: 16px;
+  }
+
+  .badge {
+    font-size: 13px;
+    padding: 3px 10px;
+  }
+
+  .sidebar-nav {
+    padding: 10px 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex: 0 0 auto;
+    width: 100%;
+    scrollbar-width: thin;
+  }
+
+  .sidebar-nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding: 4px 0;
+  }
+
+  .sidebar-nav li {
+    flex: 0 0 auto;
+  }
+
+  .sidebar-nav a {
+    padding: 8px 14px;
+    font-size: 14px;
+    border-left: none;
+    border-bottom: 2px solid transparent;
+    margin: 0 2px;
+    white-space: nowrap;
+    border-radius: 6px;
+  }
+
+  .sidebar-nav a.active {
+    border-bottom-color: var(--white);
+    border-left-color: transparent;
+  }
+
+  .sidebar-nav a i:first-child {
+    font-size: 14px;
+    width: auto;
+  }
+
+  .sidebar-nav a span {
+    display: inline;
+  }
+
+  .lock-icon {
+    display: none;
+  }
+
+  /* ----- Portal Content ----- */
+  .portal-content {
+    padding: 20px 16px;
+    min-height: auto;
+    height: auto;
+    overflow-y: visible;
+  }
+
+  .portal-container {
+    padding: 0;
+  }
+
+  /* ----- Header ----- */
+  .main-header {
+    padding: 20px 24px;
+  }
+
+  .header-title {
+    font-size: 30px;
+  }
+
+  .header-meta {
+    width: 100%;
+  }
+
+  .page-title {
+    font-size: 34px;
+  }
+
+  .page-subtitle {
+    font-size: 16px;
+  }
+
+  /* ----- Dashboard ----- */
+  .dashboard-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .dashboard-stat-card {
+    min-height: 150px;
+    padding: 20px;
+  }
+
+  .dashboard-stat-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 28px;
+  }
+
+  .dashboard-stat-value {
+    font-size: 34px;
+  }
+
+  .dashboard-stat-title {
+    font-size: 15px;
+  }
+
+  .dashboard-section-title {
+    font-size: 26px;
+  }
+
+  /* ----- Reports ----- */
+  .reports-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .report-card {
+    min-height: 240px;
+    padding: 20px;
+  }
+
+  .report-stat-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 22px;
+  }
+
+  .report-stat-title {
+    font-size: 20px;
+  }
+
+  .reports-section-title {
+    font-size: 28px;
+  }
+
+  /* ----- Profile ----- */
+  .cards-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .profile-card {
+    min-height: auto;
+    height: auto;
+  }
+
+  .card-header h3 {
+    font-size: 18px;
+  }
+
+  .table-label {
+    padding: 12px 14px;
+    font-size: 11px;
+    width: 35%;
+  }
+
+  .table-value {
+    padding: 12px 14px;
+    font-size: 13px;
+    width: 65%;
+  }
+
+  .center {
+    min-width: auto;
+    width: 100%;
+  }
+
+  /* ----- Forms ----- */
+  .login-card {
+    max-width: 420px;
+    margin: 20px;
+  }
+
+  .login-form {
+    padding: 30px;
+  }
+
+  .register-card {
+    max-width: 100%;
+    height: auto;
+    margin: 16px;
+  }
+
+  .register-form-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .register-form {
+    padding: 20px 30px;
+  }
+
+  .register-header {
+    padding: 15px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .register-header h1 {
+    font-size: 24px;
+  }
+
+  /* ----- Buttons ----- */
+  .button {
+    padding: 12px 22px;
+    font-size: 13px;
+  }
+
+  .btn-register {
+    width: auto;
+    min-width: 140px;
+  }
+
+  .btn-download {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* ----- Data Table ----- */
+  .total-stats {
+    padding: 25px;
+  }
+
+  .total-stats .stats-value {
+    font-size: 40px;
+  }
+
+  .data-card {
+    padding: 20px;
+  }
+
+  .data-card-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .data-card-title {
+    max-width: 100%;
+  }
+
+  .data-title {
+    font-size: 17px;
+  }
+
+  .data-description {
+    font-size: 16px;
+  }
+
+  .data-aside {
+    font-size: 14px;
+  }
+
+  .data-aside strong {
+    font-size: 22px;
+  }
+
+  /* ----- Modals ----- */
+  .modal-content {
+    max-width: 90%;
+    margin: 16px;
+  }
+
+  .user-modal {
+    width: 90%;
+    max-width: 450px;
+  }
+
+  .demo-popup {
+    max-width: 90%;
+    padding: 35px 25px;
+  }
+
+  /* ----- Public Sections ----- */
+  .section-title {
+    font-size: 32px;
+  }
+
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .overview-image {
+    height: 300px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-item {
+    height: 220px;
+  }
+
+  .map-container {
+    height: 380px;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faq-list {
+    max-width: 95%;
+  }
+
+  .portals-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================================
+   MOBILE LANDSCAPE & SMALL TABLET (max-width: 768px)
+   ============================================================ */
+@media screen and (max-width: 768px) {
+
+  /* ----- Layout ----- */
+  .public-layout {
+    margin-top: 60px;
+  }
+
+  /* ----- Navbar ----- */
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .logo a {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links li a {
+    font-size: 15px;
+  }
+
+  /* ----- Hero ----- */
+  .hero-section {
+    height: 60vh;
+    min-height: 400px;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  /* ----- Overview ----- */
+  .overview-text {
+    font-size: 16px;
+  }
+
+  .overview-image {
+    height: 240px;
+  }
+
+  /* ----- Stats ----- */
+  .stats-grid {
+    gap: 15px;
+  }
+
+  .stat-card {
+    flex: 1 1 160px;
+    padding: 18px 15px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stat-card i {
+    font-size: 40px;
+  }
+
+  /* ----- Footer ----- */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .footer {
+    padding: 40px 0 16px;
+  }
+
+  .footer h3 {
+    font-size: 24px;
+  }
+
+  /* ----- Portal Sidebar ----- */
+  .portal-sidebar {
+    padding: 10px 12px;
+  }
+
+  .sidebar-header {
+    padding: 10px 0;
+  }
+
+  .logo-text h2 {
+    font-size: 16px;
+  }
+
+  .logo-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .logo-icon i {
+    font-size: 18px;
+  }
+
+  .user-info {
+    font-size: 14px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 2px 8px;
+  }
+
+  .sidebar-nav {
+    padding: 8px 0;
+  }
+
+  .sidebar-nav a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .sidebar-nav a i:first-child {
+    font-size: 13px;
+  }
+
+  /* ----- Portal Content ----- */
+  .portal-content {
+    padding: 16px 12px;
+  }
+
+  /* ----- Header ----- */
+  .main-header {
+    padding: 16px 18px;
+  }
+
+  .header-title {
+    font-size: 26px;
+  }
+
+  .header-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .user-badge {
+    width: 100%;
+  }
+
+  .role-tag {
+    font-size: 14px;
+    padding: 5px 14px;
+  }
+
+  .info {
+    font-size: 11px;
+    padding: 5px 14px;
+  }
+
+  .page-title {
+    font-size: 28px;
+  }
+
+  .page-subtitle {
+    font-size: 15px;
+  }
+
+  .page-header-top {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* ----- Dashboard ----- */
+  .dashboard-stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .dashboard-stat-card {
+    min-height: 130px;
+    padding: 16px;
+    gap: 15px;
+  }
+
+  .dashboard-stat-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+
+  .dashboard-stat-value {
+    font-size: 28px;
+  }
+
+  .dashboard-stat-title {
+    font-size: 14px;
+  }
+
+  .dashboard-section-title {
+    font-size: 22px;
+  }
+
+  .dashboard-note {
+    padding: 16px;
+    font-size: 14px;
+  }
+
+  .footer-info {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  /* ----- Reports ----- */
+  .reports-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .report-card {
+    min-height: 200px;
+    padding: 18px;
+  }
+
+  .report-stat-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .report-stat-title {
+    font-size: 18px;
+  }
+
+  .report-stat-content p {
+    font-size: 14px;
+  }
+
+  .reports-section-title {
+    font-size: 24px;
+  }
+
+  /* ----- Profile ----- */
+  .cards-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .profile-card {
+    min-height: auto;
+  }
+
+  .card-header {
+    padding: 14px;
+  }
+
+  .card-header h3 {
+    font-size: 17px;
+  }
+
+  .table-label {
+    padding: 10px 12px;
+    font-size: 11px;
+    width: 38%;
+  }
+
+  .table-value {
+    padding: 10px 12px;
+    font-size: 13px;
+    width: 62%;
+  }
+
+  /* ----- Forms ----- */
+  .login-card {
+    max-width: 100%;
+    margin: 16px;
+    border-radius: 12px;
+  }
+
+  .login-form {
+    padding: 24px 20px;
+  }
+
+  .login-header {
+    padding: 24px 20px;
+  }
+
+  .login-header h1 {
+    font-size: 20px;
+  }
+
+  .login-header i {
+    font-size: 44px;
+  }
+
+  .login-form-group {
+    margin-bottom: 18px;
+  }
+
+  .register-card {
+    margin: 12px;
+    border-radius: 12px;
+  }
+
+  .register-form-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .register-form {
+    padding: 16px;
+  }
+
+  .register-header {
+    padding: 12px 16px;
+  }
+
+  .register-header h1 {
+    font-size: 20px;
+  }
+
+  .register-header i {
+    font-size: 30px;
+  }
+
+  .section-header h3 {
+    font-size: 18px;
+  }
+
+  .section-header i {
+    font-size: 20px;
+  }
+
+  .register-prompt {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .register-prompt p {
+    font-size: 13px;
+  }
+
+  .register-link {
+    font-size: 13px;
+  }
+
+  .input-wrapper input,
+  .input-wrapper select,
+  .input-wrapper textarea {
+    padding: 10px 10px 10px 32px;
+    font-size: 14px;
+  }
+
+  /* ----- Buttons ----- */
+  .button {
+    padding: 10px 18px;
+    font-size: 13px;
+    gap: 8px;
+    margin: 8px auto;
+  }
+
+  .button i {
+    font-size: 15px;
+  }
+
+  .btn-register {
+    width: 100%;
+  }
+
+  .btn-download {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-download .button {
+    margin: 4px 0;
+  }
+
+  .btn-assign {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-page-link {
+    margin: 0 8px 0 0;
+  }
+
+  .back-link {
+    font-size: 14px;
+  }
+
+  .login-footer,
+  .register-footer,
+  .back-page {
+    padding: 14px 20px;
+  }
+
+  /* ----- Data Table ----- */
+  .total-stats {
+    padding: 20px;
+  }
+
+  .total-stats .stats-value {
+    font-size: 34px;
+  }
+
+  .total-stats .stats-label {
+    font-size: 14px;
+  }
+
+  .data-card {
+    padding: 16px;
+  }
+
+  .data-card-header {
+    margin: 10px 0;
+    padding-bottom: 12px;
+  }
+
+  .data-card-title {
+    padding: 8px 12px;
+  }
+
+  .data-title {
+    font-size: 16px;
+  }
+
+  .data-description {
+    font-size: 15px;
+  }
+
+  .data-aside {
+    font-size: 13px;
+  }
+
+  .data-aside strong {
+    font-size: 20px;
+  }
+
+  .table thead tr th,
+  .table tbody tr td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  /* ----- Modals ----- */
+  .modal-content {
+    max-width: 95%;
+    margin: 12px;
+  }
+
+  .modal-header {
+    padding: 18px 16px;
+    gap: 10px;
+  }
+
+  .modal-header h3 {
+    font-size: 18px;
+  }
+
+  .modal-header i {
+    font-size: 22px;
+    padding: 12px;
+  }
+
+  .modal-body {
+    padding: 28px 18px;
+  }
+
+  .modal-body p {
+    font-size: 15px;
+  }
+
+  .modal-footer {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+  }
+
+  .modal-footer .button {
+    margin: 4px;
+    flex: 1;
+    min-width: 100px;
+  }
+
+  .user-modal {
+    width: 95%;
+    margin: 12px;
+  }
+
+  .user-modal-header {
+    font-size: 18px;
+    padding: 16px 14px;
+  }
+
+  .user-close {
+    width: 30px;
+    height: 30px;
+  }
+
+  .user-item {
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .user-name {
+    font-size: 14px;
+  }
+
+  .user-username {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  .status-pill {
+    font-size: 11px;
+    padding: 2px 8px;
+  }
+
+  .demo-popup {
+    padding: 28px 18px;
+    margin: 12px;
+  }
+
+  .demo-popup h3 {
+    font-size: 20px;
+  }
+
+  .demo-popup p {
+    font-size: 14px;
+  }
+
+  .demo-icon {
+    font-size: 42px;
+  }
+
+  .demo-close-icon {
+    top: 12px;
+    right: 14px;
+    font-size: 22px;
+    width: 30px;
+    height: 30px;
+  }
+
+  /* ----- Restricted ----- */
+  .restricted-card {
+    width: 90%;
+    padding: 30px 24px;
+  }
+
+  .restricted-card h1 {
+    font-size: 20px;
+  }
+
+  .restricted-card p {
+    font-size: 14px;
+  }
+
+  /* ----- Public Sections ----- */
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .section-title::after {
+    width: 60px;
+    height: 3px;
+  }
+
+  .overview-text {
+    font-size: 15px;
+  }
+
+  .features-list li {
+    padding: 8px 0 8px 30px;
+    font-size: 15px;
+  }
+
+  .overview-image {
+    height: 200px;
+  }
+
+  .stat-card {
+    flex: 1 1 140px;
+    padding: 15px;
+  }
+
+  .stat-card i {
+    font-size: 34px;
+  }
+
+  .stat-card h1 {
+    font-size: 22px;
+  }
+
+  .stat-card p {
+    font-size: 14px;
+  }
+
+  .partners-grid {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .partner-logo {
+    height: 110px;
+    width: 110px;
+    padding: 18px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .service-card {
+    padding: 22px 18px;
+  }
+
+  .service-card i {
+    font-size: 40px;
+  }
+
+  .service-card h1 {
+    font-size: 20px;
+  }
+
+  .service-card p {
+    font-size: 14px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .testimonial-card {
+    padding: 20px;
+  }
+
+  .testimonial-card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .testimonial-card h1 {
+    font-size: 20px;
+  }
+
+  .testimonial-card span {
+    font-size: 15px;
+  }
+
+  .testimonial-card p {
+    font-size: 14px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .gallery-item {
+    height: 180px;
+  }
+
+  .map-container {
+    height: 300px;
+  }
+
+  .map-legend {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    margin-top: 12px;
+    padding: 12px 16px;
+    justify-content: center;
+  }
+
+  .map-legend span {
+    font-size: 12px;
+    padding: 4px 12px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .why-card {
+    padding: 22px 18px;
+  }
+
+  .why-card i {
+    font-size: 40px;
+  }
+
+  .why-card h1 {
+    font-size: 20px;
+  }
+
+  .why-card p {
+    font-size: 14px;
+  }
+
+  .faq-list {
+    max-width: 100%;
+  }
+
+  .faq-q {
+    font-size: 16px;
+    padding: 18px 20px;
+  }
+
+  .faq-item.open .faq-a {
+    padding: 0 20px 20px;
+    font-size: 14px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-card {
+    padding: 30px 20px;
+  }
+
+  .contact-card i {
+    font-size: 40px;
+  }
+
+  .contact-card h1 {
+    font-size: 20px;
+  }
+
+  .contact-card p {
+    font-size: 16px;
+  }
+
+  .portals-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .portal-card {
+    padding: 28px 20px;
+  }
+
+  .portal-card i {
+    font-size: 42px;
+    margin-bottom: 18px;
+  }
+
+  .portal-card h1 {
+    font-size: 20px;
+  }
+
+  .portal-card p {
+    font-size: 14px;
+  }
+
+  .portal-card .btn-link {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  /* ----- Footer ----- */
+  .footer-grid {
+    gap: 20px;
+  }
+
+  .footer h3 {
+    font-size: 22px;
+  }
+
+  .footer p,
+  .footer ul li a {
+    font-size: 14px;
+  }
+
+  .social {
+    justify-content: flex-start;
+  }
+
+  .social a {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .footer-bottom p {
+    margin-top: 30px;
+    padding-top: 16px;
+    font-size: 13px;
+  }
+
+  /* ----- Error & Success Messages ----- */
+  .error-message,
+  .success-message {
+    font-size: 13px;
+    margin: 12px 0;
+    flex-wrap: wrap;
+  }
+
+  .status-message {
+    margin: 14px 0;
+  }
+}
+
+/* ============================================================
+   MOBILE PORTRAIT (max-width: 480px)
+   ============================================================ */
+@media screen and (max-width: 480px) {
+
+  /* ----- Layout ----- */
+  .public-layout {
+    margin-top: 55px;
+  }
+
+  .portal-content {
+    padding: 12px 8px;
+  }
+
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  /* ----- Navbar ----- */
+  .navbar {
+    padding: 10px 12px;
+  }
+
+  .navbar .container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .logo a {
+    font-size: 20px;
+    text-align: center;
+    display: block;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .nav-links li a {
+    font-size: 13px;
+    padding: 4px 0;
+  }
+
+  /* ----- Hero ----- */
+  .hero-section {
+    height: 50vh;
+    min-height: 320px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 15px;
+  }
+
+  /* ----- Overview ----- */
+  .overview-text {
+    font-size: 14px;
+  }
+
+  .features-list li {
+    padding: 6px 0 6px 26px;
+    font-size: 14px;
+  }
+
+  .features-list li::before {
+    font-size: 16px;
+  }
+
+  .overview-image {
+    height: 170px;
+  }
+
+  /* ----- Stats ----- */
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    flex: 1 1 100%;
+    padding: 14px;
+    flex-direction: row;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .stat-card i {
+    font-size: 30px;
+  }
+
+  .stat-card h1 {
+    font-size: 20px;
+  }
+
+  .stat-card p {
+    font-size: 13px;
+  }
+
+  /* ----- Footer ----- */
+  .footer {
+    padding: 30px 0 12px;
+  }
+
+  .footer h3 {
+    font-size: 20px;
+  }
+
+  .footer p,
+  .footer ul li a {
+    font-size: 13px;
+  }
+
+  .social a {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+    margin-top: 24px;
+    padding-top: 14px;
+  }
+
+  /* ----- Portal Sidebar ----- */
+  .portal-sidebar {
+    padding: 8px 10px;
+  }
+
+  .sidebar-header {
+    padding: 8px 0;
+  }
+
+  .logo-text h2 {
+    font-size: 14px;
+  }
+
+  .logo-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .logo-icon i {
+    font-size: 14px;
+  }
+
+  .portal-subtitle {
+    font-size: 9px;
+  }
+
+  .user-info {
+    font-size: 12px;
+  }
+
+  .badge {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+
+  .sidebar-nav {
+    padding: 6px 0;
+  }
+
+  .sidebar-nav a {
+    padding: 5px 10px;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .sidebar-nav a i:first-child {
+    font-size: 11px;
+  }
+
+  /* ----- Header ----- */
+  .main-header {
+    padding: 14px 16px;
+    border-radius: 8px;
+  }
+
+  .header-title {
+    font-size: 22px;
+    margin-left: 0;
+  }
+
+  .role-tag {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  .info {
+    font-size: 10px;
+    padding: 4px 10px;
+    gap: 6px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .page-subtitle {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  /* ----- Dashboard ----- */
+  .dashboard-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .dashboard-stat-card {
+    min-height: 110px;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .dashboard-stat-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    border-radius: 10px;
+  }
+
+  .dashboard-stat-value {
+    font-size: 24px;
+  }
+
+  .dashboard-stat-title {
+    font-size: 13px;
+  }
+
+  .dashboard-section-title {
+    font-size: 20px;
+    gap: 6px;
+  }
+
+  .dashboard-note {
+    padding: 14px;
+    font-size: 13px;
+  }
+
+  /* ----- Reports ----- */
+  .reports-grid {
+    gap: 12px;
+  }
+
+  .report-card {
+    min-height: 170px;
+    padding: 16px;
+  }
+
+  .report-stat-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+  }
+
+  .report-stat-title {
+    font-size: 16px;
+  }
+
+  .report-stat-content p {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .reports-section-title {
+    font-size: 22px;
+  }
+
+  /* ----- Profile ----- */
+  .cards-row {
+    gap: 12px;
+  }
+
+  .card-header {
+    padding: 12px;
+  }
+
+  .card-header h3 {
+    font-size: 16px;
+  }
+
+  .table-label {
+    padding: 8px 10px;
+    font-size: 10px;
+    width: 40%;
+  }
+
+  .table-value {
+    padding: 8px 10px;
+    font-size: 12px;
+    width: 60%;
+  }
+
+  /* ----- Forms ----- */
+  .login-card {
+    margin: 10px;
+    border-radius: 10px;
+  }
+
+  .login-form {
+    padding: 18px 16px;
+  }
+
+  .login-header {
+    padding: 18px 16px;
+  }
+
+  .login-header i {
+    font-size: 36px;
+    margin-bottom: 6px;
+  }
+
+  .login-header h1 {
+    font-size: 18px;
+  }
+
+  .login-form-group {
+    margin-bottom: 14px;
+  }
+
+  .register-card {
+    margin: 8px;
+    border-radius: 10px;
+  }
+
+  .register-form {
+    padding: 12px;
+  }
+
+  .register-header h1 {
+    font-size: 18px;
+  }
+
+  .register-header i {
+    font-size: 26px;
+  }
+
+  .section-header h3 {
+    font-size: 16px;
+  }
+
+  .section-header i {
+    font-size: 18px;
+  }
+
+  .register-prompt p {
+    font-size: 12px;
+  }
+
+  .register-link {
+    font-size: 12px;
+  }
+
+  .input-wrapper input,
+  .input-wrapper select,
+  .input-wrapper textarea {
+    padding: 8px 8px 8px 28px;
+    font-size: 13px;
+  }
+
+  /* ----- Buttons ----- */
+  .button {
+    padding: 8px 14px;
+    font-size: 12px;
+    gap: 4px;
+    border-radius: 8px;
+    margin: 6px auto;
+  }
+
+  .button i {
+    font-size: 13px;
+  }
+
+  .btn-download .button {
+    margin: 3px 0;
+  }
+
+  .btn-page-link {
+    margin: 0 4px 0 0;
+  }
+
+  .back-link {
+    font-size: 13px;
+  }
+
+  .login-footer,
+  .register-footer,
+  .back-page {
+    padding: 10px 16px;
+  }
+
+  /* ----- Data Table ----- */
+  .total-stats {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .total-stats .stats-value {
+    font-size: 28px;
+  }
+
+  .total-stats .stats-label {
+    font-size: 12px;
+  }
+
+  .data-card {
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .data-card-header {
+    margin: 6px 0;
+    padding-bottom: 8px;
+  }
+
+  .data-card-title {
+    padding: 6px 10px;
+  }
+
+  .data-title {
+    font-size: 14px;
+  }
+
+  .data-description {
+    font-size: 13px;
+  }
+
+  .data-aside {
+    font-size: 12px;
+  }
+
+  .data-aside strong {
+    font-size: 17px;
+  }
+
+  .table thead tr th,
+  .table tbody tr td {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
+
+  /* ----- Modals ----- */
+  .modal-content {
+    max-width: 98%;
+    margin: 8px;
+    border-radius: 10px;
+  }
+
+  .modal-header {
+    padding: 14px 12px;
+    gap: 8px;
+  }
+
+  .modal-header h3 {
+    font-size: 16px;
+  }
+
+  .modal-header i {
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .modal-body {
+    padding: 20px 14px;
+  }
+
+  .modal-body p {
+    font-size: 14px;
+  }
+
+  .modal-footer {
+    gap: 4px;
+    padding: 4px;
+  }
+
+  .modal-footer .button {
+    margin: 4px;
+    flex: 1;
+    min-width: 70px;
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+
+  .user-modal {
+    width: 98%;
+    margin: 8px;
+  }
+
+  .user-modal-header {
+    font-size: 16px;
+    padding: 12px 12px;
+  }
+
+  .user-close {
+    width: 26px;
+    height: 26px;
+  }
+
+  .user-item {
+    padding: 8px 10px;
+  }
+
+  .user-name {
+    font-size: 13px;
+  }
+
+  .user-username {
+    font-size: 11px;
+    margin-left: 4px;
+  }
+
+  .status-pill {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+
+  .demo-popup {
+    padding: 24px 14px;
+    margin: 8px;
+    border-radius: 10px;
+  }
+
+  .demo-popup h3 {
+    font-size: 18px;
+  }
+
+  .demo-popup p {
+    font-size: 13px;
+  }
+
+  .demo-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+
+  .demo-close-icon {
+    top: 10px;
+    right: 12px;
+    font-size: 20px;
+    width: 28px;
+    height: 28px;
+  }
+
+  /* ----- Restricted ----- */
+  .restricted-card {
+    padding: 24px 16px;
+  }
+
+  .restricted-card h1 {
+    font-size: 18px;
+  }
+
+  .restricted-card p {
+    font-size: 13px;
+  }
+
+  .restricted-card .button {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
+  /* ----- Public Sections ----- */
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .section-title::after {
+    width: 50px;
+    height: 3px;
+  }
+
+  .overview-image {
+    height: 150px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-card {
+    padding: 18px 16px;
+  }
+
+  .service-card i {
+    font-size: 34px;
+  }
+
+  .service-card h1 {
+    font-size: 18px;
+  }
+
+  .service-card p {
+    font-size: 13px;
+  }
+
+  .testimonial-card {
+    padding: 16px;
+  }
+
+  .testimonial-card img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .testimonial-card h1 {
+    font-size: 18px;
+  }
+
+  .testimonial-card span {
+    font-size: 14px;
+  }
+
+  .testimonial-card p {
+    font-size: 13px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .gallery-item {
+    height: 160px;
+  }
+
+  .map-container {
+    height: 220px;
+  }
+
+  .map-legend {
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .map-legend span {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .why-card {
+    padding: 18px 16px;
+  }
+
+  .why-card i {
+    font-size: 34px;
+  }
+
+  .why-card h1 {
+    font-size: 18px;
+  }
+
+  .why-card p {
+    font-size: 13px;
+  }
+
+  .faq-q {
+    font-size: 14px;
+    padding: 14px 16px;
+  }
+
+  .faq-item.open .faq-a {
+    padding: 0 16px 16px;
+    font-size: 13px;
+  }
+
+  .contact-card {
+    padding: 24px 16px;
+  }
+
+  .contact-card i {
+    font-size: 34px;
+    margin-bottom: 14px;
+  }
+
+  .contact-card h1 {
+    font-size: 18px;
+  }
+
+  .contact-card p {
+    font-size: 15px;
+  }
+
+  .portals-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .portal-card {
+    padding: 22px 16px;
+  }
+
+  .portal-card i {
+    font-size: 36px;
+    margin-bottom: 14px;
+  }
+
+  .portal-card h1 {
+    font-size: 18px;
+  }
+
+  .portal-card p {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .portal-card .btn-link {
+    padding: 8px 16px;
+    font-size: 13px;
+    margin: 4px;
+  }
+
+  /* ----- Error & Success Messages ----- */
+  .error-message,
+  .success-message {
+    font-size: 12px;
+    margin: 8px 0;
+  }
+
+  .status-message {
+    margin: 10px 0;
+  }
+}
+
+/* ============================================================
+   EXTRA SMALL (max-width: 360px)
+   ============================================================ */
+@media screen and (max-width: 360px) {
+
+  /* ----- Hero ----- */
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-text p {
+    font-size: 13px;
+  }
+
+  /* ----- Dashboard ----- */
+  .dashboard-stat-card {
+    min-height: 100px;
+    padding: 12px;
+  }
+
+  .dashboard-stat-value {
+    font-size: 22px;
+  }
+
+  .dashboard-stat-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  /* ----- Forms ----- */
+  .input-wrapper input,
+  .input-wrapper select,
+  .input-wrapper textarea {
+    padding: 6px 6px 6px 26px;
+    font-size: 12px;
+  }
+
+  /* ----- Buttons ----- */
+  .button {
+    font-size: 11px;
+    padding: 6px 12px;
+  }
+
+  /* ----- Data Table ----- */
+  .table thead tr th,
+  .table tbody tr td {
+    font-size: 10px;
+    padding: 3px 4px;
+  }
+
+  /* ----- Modals ----- */
+  .modal-header h3 {
+    font-size: 14px;
+  }
+
+  .modal-body p {
+    font-size: 13px;
+  }
+
+  .modal-footer .button {
+    font-size: 10px;
+    padding: 4px 8px;
+    min-width: 60px;
+  }
+
+  .user-modal-header {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .user-name {
+    font-size: 12px;
+  }
+
+  .demo-popup h3 {
+    font-size: 16px;
+  }
+
+  .demo-popup p {
+    font-size: 12px;
+  }
+
+  /* ----- Public ----- */
+  .section-title {
+    font-size: 20px;
+  }
+
+  .page-title {
+    font-size: 20px;
+  }
+
+  .header-title {
+    font-size: 18px;
+  }
+
+  .sidebar-nav a {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .sidebar-nav a i:first-child {
+    font-size: 10px;
+  }
+
+  .navbar .container {
+    gap: 4px;
+  }
+
+  .nav-links {
+    gap: 6px;
+  }
+
+  .nav-links li a {
+    font-size: 12px;
+  }
+
+  .portals-grid {
+    gap: 10px;
+  }
+
+  .portal-card {
+    padding: 18px 14px;
+  }
+
+  .portal-card i {
+    font-size: 30px;
+  }
+
+  .portal-card h1 {
+    font-size: 16px;
+  }
+
+  .portal-card p {
+    font-size: 12px;
+  }
+
+  .portal-card .btn-link {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+
+  .register-prompt p {
+    font-size: 11px;
+  }
+
+  .register-link {
+    font-size: 11px;
+  }
+
+  .stat-card {
+    padding: 10px;
+  }
+
+  .stat-card i {
+    font-size: 26px;
+  }
+
+  .stat-card h1 {
+    font-size: 18px;
+  }
+
+  .stat-card p {
+    font-size: 12px;
+  }
+
+  .footer h3 {
+    font-size: 18px;
+  }
+
+  .footer p,
+  .footer ul li a {
+    font-size: 12px;
+  }
+}
