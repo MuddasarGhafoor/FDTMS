@@ -10,23 +10,11 @@ export async function GET() {
       return NextResponse.json({ error: "Unauthorized: No session" }, { status: 401 });
     }
 
-    let user = null;
-
-    if (!sessionCookie) {
-      return NextResponse.json(
-        { error: "No session found" },
-        { status: 401 }
-      );
-    }
-
+    let user;
     try {
       user = JSON.parse(sessionCookie);
-    } catch (err) {
-      console.error("Cookie parse failed:", sessionCookie);
-      return NextResponse.json(
-        { error: "Corrupted session" },
-        { status: 401 }
-      );
+    } catch {
+      return NextResponse.json({ error: "Invalid session" }, { status: 401 });
     }
 
     if (!user?.id) {

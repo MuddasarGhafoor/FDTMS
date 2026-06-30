@@ -14,7 +14,7 @@ export default async function VictimProfilePage() {
 
   const sessionCookie = cookies().get('session')?.value || '';
 
-  const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'}/api/profile`, {
+  const res = await fetch('/api/profile', {
     cache: 'no-store',
     headers: {
       Cookie: `session=${sessionCookie}`,
