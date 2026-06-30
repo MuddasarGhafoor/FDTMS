@@ -30,15 +30,15 @@ export default function ConfirmModal({
   const handleConfirm = async (e) => {
     e.preventDefault();
     setIsOpen(false);
-    
+
     setShowDemoPopup(true);
   };
-  
+
   const roleColor = getRoleColor(role);
 
   return (
     <>
-      <button type="button" className="button" style={{background: roleColor}} onClick={() => setIsOpen(true)}>
+      <button type="button" className="button" style={{ background: roleColor }} onClick={() => setIsOpen(true)}>
         {triggerText}
       </button>
 
@@ -87,7 +87,7 @@ export default function ConfirmModal({
             </p>
 
             <a
-              href="https://muddasar-ali.vercel.app/"
+              href="https://nafeesa-mushtaq-portfolio-smoky.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="demo-main-link"
@@ -96,7 +96,7 @@ export default function ConfirmModal({
             </a>
 
             <a
-              href="https://nafeesa-mushtaq-portfolio-smoky.vercel.app/"
+              href="https://muddasar-ali.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="demo-main-link"

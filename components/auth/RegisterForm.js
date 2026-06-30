@@ -502,7 +502,7 @@ export default function RegisterForm({
 
               {/* Link Style */}
               <a
-                href="https://muddasar-ali.vercel.app/"
+                href="https://nafeesa-mushtaq-portfolio-smoky.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="demo-main-link"
@@ -511,7 +511,7 @@ export default function RegisterForm({
               </a>
 
               <a
-                href="https://nafeesa-mushtaq-portfolio-smoky.vercel.app/"
+                href="https://muddasar-ali.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="demo-main-link"
