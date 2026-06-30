@@ -14,7 +14,12 @@ export default async function ProviderProfilePage() {
 
   const sessionCookie = cookies().get('session')?.value || '';
 
-  const res = await fetch('/api/profile', {
+  const baseUrl =
+    process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : 'http://localhost:3000';
+
+  const res = await fetch(`${baseUrl}/api/profile`, {
     cache: 'no-store',
     headers: {
       Cookie: `session=${sessionCookie}`,
