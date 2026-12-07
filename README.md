@@ -226,6 +226,6 @@ This repository doesn't include a license yet, so all rights are reserved by def
 
 <div align="center">
 
-Built by [MuddasarGhafoor](https://github.com/MuddasarGhafoor) · [Live demo](https://fdtms.vercel.app/)
+Built by [MuddasarGhafoor](https://github.com/MuddasarGhafoor) and [Nafeesa-Mushtaq](https://github.com/Nafeesa-Mushtaq) · [Live demo](https://fdtms.vercel.app/)
 
 </div>
