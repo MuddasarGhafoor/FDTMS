@@ -12,6 +12,7 @@ A role-based web platform for coordinating flood relief. Victims request aid, NG
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-1a5f7a)](LICENSE)
 
 </div>
 
@@ -220,7 +221,7 @@ FDTMS is a demo project. To make every portal easy to explore, each login page s
 
 ## License
 
-This repository doesn't include a license yet, so all rights are reserved by default.
+Released under the [MIT License](LICENSE). © 2026 Muddasar Ali Ghafoor and Nafeesa Mushtaq.
 
 ---
 
