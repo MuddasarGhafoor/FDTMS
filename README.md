@@ -6,6 +6,8 @@
 
 A role-based web platform for coordinating flood relief. Victims request aid, NGOs and government providers manage stock, staff verify and assign requests, and admins oversee the whole process with exportable reports.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-fdtms.vercel.app-1a5f7a?style=for-the-badge&logo=vercel&logoColor=white)](https://fdtms.vercel.app/)
+
 ![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql&logoColor=white)
